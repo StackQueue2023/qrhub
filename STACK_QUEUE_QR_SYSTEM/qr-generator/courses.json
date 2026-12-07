@@ -1,0 +1,557 @@
+{
+    "baseUrl": "https://stackqueue-hub.netlify.app",
+    "courses": [
+        {
+            "no": 1,
+            "id": "c-programming",
+            "name": "C Programming Foundation",
+            "category": "Programming & Fundamentals",
+            "syllabus": "syllabus/c-programming.pdf",
+            "aliases": [
+                "c",
+                "c-programming",
+                "1",
+                "01"
+            ]
+        },
+        {
+            "no": 2,
+            "id": "cpp-programming",
+            "name": "C++ Programming Mastery",
+            "category": "Programming & Fundamentals",
+            "syllabus": "syllabus/cpp-programming.pdf",
+            "aliases": [
+                "cpp",
+                "c++",
+                "cpp-programming",
+                "2",
+                "02"
+            ]
+        },
+        {
+            "no": 3,
+            "id": "java",
+            "name": "Java Programming Language",
+            "category": "Programming & Fundamentals",
+            "syllabus": "syllabus/java.pdf",
+            "aliases": [
+                "java",
+                "java-programming",
+                "3",
+                "03"
+            ]
+        },
+        {
+            "no": 4,
+            "id": "python",
+            "name": "Python Programming",
+            "category": "Programming & Fundamentals",
+            "syllabus": "syllabus/python.pdf",
+            "aliases": [
+                "python",
+                "python-programming",
+                "4",
+                "04"
+            ]
+        },
+        {
+            "no": 5,
+            "id": "dsa",
+            "name": "Data Structures & Algorithms (DSA)",
+            "category": "Programming & Fundamentals",
+            "syllabus": "syllabus/dsa.pdf",
+            "aliases": [
+                "dsa",
+                "data-structures",
+                "5",
+                "05"
+            ]
+        },
+        {
+            "no": 6,
+            "id": "full-stack-web",
+            "name": "Full Stack Web Development",
+            "category": "Web Development",
+            "syllabus": "syllabus/full-stack-web.pdf",
+            "aliases": [
+                "full-stack",
+                "full-stack-web",
+                "6",
+                "06"
+            ]
+        },
+        {
+            "no": 7,
+            "id": "java-full-stack",
+            "name": "Java Full Stack Development",
+            "category": "Web Development",
+            "syllabus": "syllabus/java-full-stack.pdf",
+            "aliases": [
+                "java-full-stack",
+                "java-fullstack",
+                "7",
+                "07"
+            ]
+        },
+        {
+            "no": 8,
+            "id": "python-full-stack",
+            "name": "Python Full Stack Development",
+            "category": "Web Development",
+            "syllabus": "syllabus/python-full-stack.pdf",
+            "aliases": [
+                "python-full-stack",
+                "python-fullstack",
+                "8",
+                "08"
+            ]
+        },
+        {
+            "no": 9,
+            "id": "modern-full-stack",
+            "name": "Full-Stack Development Masterclass",
+            "category": "Web Development",
+            "syllabus": "syllabus/modern-full-stack.pdf",
+            "aliases": [
+                "modern-full-stack",
+                "femn-stack",
+                "9",
+                "09"
+            ]
+        },
+        {
+            "no": 10,
+            "id": "mern-stack",
+            "name": "MERN Stack Development",
+            "category": "Web Development",
+            "syllabus": "syllabus/mern-stack.pdf",
+            "aliases": [
+                "mern",
+                "mern-stack",
+                "10"
+            ]
+        },
+        {
+            "no": 11,
+            "id": "mean-stack",
+            "name": "MEAN Stack Development",
+            "category": "Web Development",
+            "syllabus": "syllabus/mean-stack.pdf",
+            "aliases": [
+                "mean",
+                "mean-stack",
+                "11"
+            ]
+        },
+        {
+            "no": 12,
+            "id": "mysql",
+            "name": "MySQL Database Mastery",
+            "category": "Database & Backend",
+            "syllabus": "syllabus/mysql.pdf",
+            "aliases": [
+                "mysql",
+                "sql",
+                "mysql-database",
+                "12"
+            ]
+        },
+        {
+            "no": 13,
+            "id": "mongodb",
+            "name": "MongoDB Mastery",
+            "category": "Database & Backend",
+            "syllabus": "syllabus/mongodb.pdf",
+            "aliases": [
+                "mongodb",
+                "mongo",
+                "13"
+            ]
+        },
+        {
+            "no": 14,
+            "id": "data-science",
+            "name": "Data Science Masterclass",
+            "category": "Data & AI",
+            "syllabus": "syllabus/data-science.pdf",
+            "aliases": [
+                "data-science",
+                "datascience",
+                "14"
+            ]
+        },
+        {
+            "no": 15,
+            "id": "data-analytics",
+            "name": "Data Analytics",
+            "category": "Data & AI",
+            "syllabus": "syllabus/data-analytics.pdf",
+            "aliases": [
+                "data-analytics",
+                "dataanalytics",
+                "15"
+            ]
+        },
+        {
+            "no": 16,
+            "id": "business-analytics",
+            "name": "Business Analytics",
+            "category": "Data & AI",
+            "syllabus": "syllabus/business-analytics.pdf",
+            "aliases": [
+                "business-analytics",
+                "16"
+            ]
+        },
+        {
+            "no": 17,
+            "id": "big-data",
+            "name": "Big Data Engineering",
+            "category": "Data & AI",
+            "syllabus": "syllabus/big-data.pdf",
+            "aliases": [
+                "big-data",
+                "bigdata",
+                "17"
+            ]
+        },
+        {
+            "no": 18,
+            "id": "ai",
+            "name": "Artificial Intelligence (AI)",
+            "category": "Data & AI",
+            "syllabus": "syllabus/ai.pdf",
+            "aliases": [
+                "ai",
+                "ai-ml",
+                "artificial-intelligence",
+                "18"
+            ]
+        },
+        {
+            "no": 19,
+            "id": "machine-learning",
+            "name": "Machine Learning",
+            "category": "Data & AI",
+            "syllabus": "syllabus/machine-learning.pdf",
+            "aliases": [
+                "machine-learning",
+                "ml",
+                "19"
+            ]
+        },
+        {
+            "no": 20,
+            "id": "deep-learning",
+            "name": "Deep Learning & Neural Networks",
+            "category": "Data & AI",
+            "syllabus": "syllabus/deep-learning.pdf",
+            "aliases": [
+                "deep-learning",
+                "dl",
+                "20"
+            ]
+        },
+        {
+            "no": 21,
+            "id": "rpa",
+            "name": "Robotic Process Automation (RPA)",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/rpa.pdf",
+            "aliases": [
+                "rpa",
+                "robotic-process-automation",
+                "21"
+            ]
+        },
+        {
+            "no": 22,
+            "id": "cloud-computing",
+            "name": "AWS Cloud Computing",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/cloud-computing.pdf",
+            "aliases": [
+                "cloud-computing",
+                "aws",
+                "aws-cloud",
+                "22"
+            ]
+        },
+        {
+            "no": 23,
+            "id": "azure-cloud",
+            "name": "Azure Cloud Computing",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/azure-cloud.pdf",
+            "aliases": [
+                "azure",
+                "azure-cloud",
+                "23"
+            ]
+        },
+        {
+            "no": 24,
+            "id": "devops",
+            "name": "DevOps Engineering",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/devops.pdf",
+            "aliases": [
+                "devops",
+                "devops-engineering",
+                "24"
+            ]
+        },
+        {
+            "no": 25,
+            "id": "docker-kubernetes",
+            "name": "Docker & Kubernetes Training",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/docker-kubernetes.pdf",
+            "aliases": [
+                "docker-kubernetes",
+                "docker",
+                "k8s",
+                "kubernetes",
+                "25"
+            ]
+        },
+        {
+            "no": 26,
+            "id": "cybersecurity",
+            "name": "Cybersecurity Specialist",
+            "category": "Security",
+            "syllabus": "syllabus/cybersecurity.pdf",
+            "aliases": [
+                "cybersecurity",
+                "cyber-security",
+                "26"
+            ]
+        },
+        {
+            "no": 27,
+            "id": "ethical-hacking",
+            "name": "Ethical Hacking & Penetration Testing",
+            "category": "Security",
+            "syllabus": "syllabus/ethical-hacking.pdf",
+            "aliases": [
+                "ethical-hacking",
+                "hacking",
+                "pen-testing",
+                "27"
+            ]
+        },
+        {
+            "no": 28,
+            "id": "network-security",
+            "name": "Network Security",
+            "category": "Security",
+            "syllabus": "syllabus/network-security.pdf",
+            "aliases": [
+                "network-security",
+                "networksecurity",
+                "28"
+            ]
+        },
+        {
+            "no": 29,
+            "id": "blockchain",
+            "name": "Blockchain Development",
+            "category": "Emerging Tech",
+            "syllabus": "syllabus/blockchain.pdf",
+            "aliases": [
+                "blockchain",
+                "web3",
+                "29"
+            ]
+        },
+        {
+            "no": 30,
+            "id": "flutter-basics",
+            "name": "Flutter App Development Basics",
+            "category": "Mobile App Development",
+            "syllabus": "syllabus/flutter-basics.pdf",
+            "aliases": [
+                "flutter-basics",
+                "flutter",
+                "30"
+            ]
+        },
+        {
+            "no": 31,
+            "id": "advanced-flutter",
+            "name": "Advanced Flutter Development",
+            "category": "Mobile App Development",
+            "syllabus": "syllabus/advanced-flutter.pdf",
+            "aliases": [
+                "advanced-flutter",
+                "flutter-advanced",
+                "31"
+            ]
+        },
+        {
+            "no": 32,
+            "id": "figma-uiux",
+            "name": "Figma UI/UX Design Fundamentals",
+            "category": "Design & UI/UX",
+            "syllabus": "syllabus/figma-uiux.pdf",
+            "aliases": [
+                "figma-uiux",
+                "figma",
+                "uiux",
+                "32"
+            ]
+        },
+        {
+            "no": 33,
+            "id": "figma-intermediate",
+            "name": "Figma Intermediate UI/UX Design",
+            "category": "Design & UI/UX",
+            "syllabus": "syllabus/figma-intermediate.pdf",
+            "aliases": [
+                "figma-intermediate",
+                "33"
+            ]
+        },
+        {
+            "no": 34,
+            "id": "power-automate",
+            "name": "Power Automate Workflow Automation",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/power-automate.pdf",
+            "aliases": [
+                "power-automate",
+                "34"
+            ]
+        },
+        {
+            "no": 35,
+            "id": "automation-anywhere",
+            "name": "Automation Anywhere RPA",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/automation-anywhere.pdf",
+            "aliases": [
+                "automation-anywhere",
+                "35"
+            ]
+        },
+        {
+            "no": 36,
+            "id": "automation-anywhere-advanced",
+            "name": "Automation Anywhere Advanced Mastery",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/automation-anywhere-advanced.pdf",
+            "aliases": [
+                "automation-anywhere-advanced",
+                "36"
+            ]
+        },
+        {
+            "no": 37,
+            "id": "selenium-testing",
+            "name": "Selenium Automation Testing",
+            "category": "Automation & Cloud",
+            "syllabus": "syllabus/selenium-testing.pdf",
+            "aliases": [
+                "selenium-testing",
+                "selenium",
+                "testing",
+                "37"
+            ]
+        },
+        {
+            "no": 38,
+            "id": "dca",
+            "name": "Diploma in Computer Applications (DCA)",
+            "category": "Professional Diplomas",
+            "syllabus": "syllabus/dca.pdf",
+            "aliases": [
+                "dca",
+                "diploma-computer-applications",
+                "38"
+            ]
+        },
+        {
+            "no": 39,
+            "id": "tally-prime",
+            "name": "Tally Prime Accounting",
+            "category": "Finance & Accounting",
+            "syllabus": "syllabus/tally-prime.pdf",
+            "aliases": [
+                "tally-prime",
+                "tally",
+                "39"
+            ]
+        },
+        {
+            "no": 40,
+            "id": "dsa-diploma",
+            "name": "Diploma in Software Applications (DSA)",
+            "category": "Professional Diplomas",
+            "syllabus": "syllabus/dsa-diploma.pdf",
+            "aliases": [
+                "dsa-diploma",
+                "40"
+            ]
+        },
+        {
+            "no": 41,
+            "id": "kids-computer-fundamentals",
+            "name": "Kids Computer Fundamentals",
+            "category": "Kids Tech Adventure",
+            "syllabus": "syllabus/kids-computer-fundamentals.pdf",
+            "aliases": [
+                "kids-computer-fundamentals",
+                "kids-computer",
+                "41"
+            ]
+        },
+        {
+            "no": 42,
+            "id": "kids-c-coding",
+            "name": "Kids Coding: C Programming Adventure",
+            "category": "Kids Tech Adventure",
+            "syllabus": "syllabus/kids-c-coding.pdf",
+            "aliases": [
+                "kids-c-coding",
+                "kids-c",
+                "42"
+            ]
+        },
+        {
+            "no": 43,
+            "id": "kids-cpp-coding",
+            "name": "Kids C++ Programming Adventure",
+            "category": "Kids Tech Adventure",
+            "syllabus": "syllabus/kids-cpp-coding.pdf",
+            "aliases": [
+                "kids-cpp-coding",
+                "kids-cpp",
+                "43"
+            ]
+        },
+        {
+            "no": 44,
+            "id": "kids-java-coding",
+            "name": "Kids Java Coding Adventure",
+            "category": "Kids Tech Adventure",
+            "syllabus": "syllabus/kids-java-coding.pdf",
+            "aliases": [
+                "kids-java-coding",
+                "kids-java",
+                "44"
+            ]
+        },
+        {
+            "no": 45,
+            "id": "kids-python-coding",
+            "name": "Kids Python Programming Course",
+            "category": "Kids Tech Adventure",
+            "syllabus": "syllabus/kids-python-coding.pdf",
+            "aliases": [
+                "kids-python-coding",
+                "kids-python",
+                "45"
+            ]
+        }
+    ]
+}
